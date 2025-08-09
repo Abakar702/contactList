@@ -1,0 +1,133 @@
+/* AddEdit.css */
+:root {
+    --bg: #0f172a;           /* slate-900 */
+    --card: #111827;         /* gray-900 */
+    --muted: #94a3b8;        /* slate-400 */
+    --text: #e5e7eb;         /* gray-200 */
+    --accent: #22d3ee;       /* cyan-400 */
+    --accent-2: #a78bfa;     /* violet-400 */
+    --success: #10b981;      /* emerald-500 */
+    --danger: #ef4444;       /* red-500 */
+    --warning: #f59e0b;      /* amber-500 */
+    --border: rgba(148, 163, 184, 0.15);
+    --shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.02);
+  }
+  
+  .addedit-container {
+    min-height: calc(100vh - 120px);
+    padding: 48px 24px;
+    background: radial-gradient(1200px 600px at 85% -100px, rgba(34, 211, 238, 0.15), transparent 60%),
+                radial-gradient(900px 500px at 10% -120px, rgba(167, 139, 250, 0.12), transparent 50%),
+                var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .form-card {
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(6px);
+  }
+  
+  .form-title {
+    margin: 0 0 24px;
+    color: var(--text);
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.2px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 15px;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .form-group input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.15);
+  }
+  
+  .form-group input::placeholder {
+    color: rgba(148, 163, 184, 0.5);
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+    gap: 12px;
+  }
+  
+  .btn {
+    appearance: none;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #0b1020;
+    cursor: pointer;
+    transition: transform 0.08s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    flex: 1;
+    text-align: center;
+  }
+  
+  .btn:active {
+    transform: translateY(1px) scale(0.995);
+  }
+  
+  .btn-add {
+    background: linear-gradient(135deg, var(--success), #34d399);
+  }
+  
+  .btn-cancel {
+    background: linear-gradient(135deg, var(--muted), #64748b);
+    color: var(--text);
+  }
+  
+  .btn:hover {
+    filter: brightness(1.05) saturate(1.02);
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .addedit-container {
+      padding: 24px 16px;
+    }
+    
+    .form-card {
+      padding: 24px;
+    }
+    
+    .form-actions {
+      flex-direction: column;
+    }
+  }

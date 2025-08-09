@@ -1,0 +1,110 @@
+/* View.css */
+.view-container {
+    min-height: calc(100vh - 120px);
+    padding: 48px 24px;
+    background: radial-gradient(1200px 600px at 85% -100px, rgba(34, 211, 238, 0.15), transparent 60%),
+                radial-gradient(900px 500px at 10% -120px, rgba(167, 139, 250, 0.12), transparent 50%),
+                var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.view-card {
+    width: 100%;
+    max-width: 600px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(6px);
+}
+
+.view-title {
+    margin: 0 0 24px;
+    color: var(--text);
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.2px;
+}
+
+.view-details {
+    margin-bottom: 32px;
+}
+
+.detail-row {
+    display: flex;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-label {
+    flex: 0 0 120px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.detail-value {
+    flex: 1;
+    color: var(--text);
+}
+
+.view-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn {
+    appearance: none;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #0b1020;
+    cursor: pointer;
+    transition: transform 0.08s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-back {
+    background: linear-gradient(135deg, var(--muted), #64748b);
+    color: var(--text);
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, var(--accent), #60a5fa);
+}
+
+.btn:hover {
+    filter: brightness(1.05) saturate(1.02);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .view-container {
+        padding: 24px 16px;
+    }
+    
+    .view-card {
+        padding: 24px;
+    }
+    
+    .view-actions {
+        flex-direction: column;
+    }
+    
+    .detail-row {
+        flex-direction: column;
+    }
+    
+    .detail-label {
+        margin-bottom: 4px;
+    }
+}
